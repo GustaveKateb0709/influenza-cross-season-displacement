@@ -1,0 +1,667 @@
+{
+  "generated": "2026-11-29",
+  "scripts": [
+    "code/stmf_baseline.py",
+    "code/stmf_main.py"
+  ],
+  "inputs_md5": {
+    "stmf_csv": "5135c1f94f4c904ee7bb98ce85682352",
+    "season_panel": "2eb96111b0adcf22ebb6fe2ba2757cc8"
+  },
+  "analysis": "severe−nonsevere mean pct_dev after severe A(H3N2) seasons, lags 26–52, all-cause (DTotal), 37 STMF entities, multi-country main line",
+  "main_estimate": {
+    "definition": "entity-level severe−nonsevere difference in mean pct_dev (lags 26–52), pooled with weights = n_severe; entity-level t CI (SE=sd(d_e)/√n); within-entity label permutation, 10,000 draws, two-sided",
+    "pooled_weighted": -0.518635156781787,
+    "se_entity_t": 0.41607158949160605,
+    "ci_lo": -1.3624674514081137,
+    "ci_hi": 0.32519713784453985,
+    "perm_p_two_sided": 0.269,
+    "n_entities": 37,
+    "n_seasons": 467,
+    "n_severe_seasons": 134,
+    "per_entity": {
+      "Australia": {
+        "d_e": -0.4063608192381448,
+        "n_severe": 2
+      },
+      "Austria": {
+        "d_e": 5.734202314275924,
+        "n_severe": 3
+      },
+      "Belgium": {
+        "d_e": -2.1861875671894087,
+        "n_severe": 4
+      },
+      "Bulgaria": {
+        "d_e": -2.768800484435327,
+        "n_severe": 3
+      },
+      "Canada": {
+        "d_e": 2.6340927241297507,
+        "n_severe": 3
+      },
+      "Chile": {
+        "d_e": -2.7912802095722062,
+        "n_severe": 2
+      },
+      "Croatia": {
+        "d_e": 1.41907942697551,
+        "n_severe": 4
+      },
+      "Czech Republic": {
+        "d_e": -3.3818338329828075,
+        "n_severe": 4
+      },
+      "Denmark": {
+        "d_e": 0.3275730410371174,
+        "n_severe": 5
+      },
+      "England and Wales": {
+        "d_e": -2.098756568573962,
+        "n_severe": 3
+      },
+      "Estonia": {
+        "d_e": 2.039635821937995,
+        "n_severe": 4
+      },
+      "Finland": {
+        "d_e": -0.20262503329861214,
+        "n_severe": 4
+      },
+      "France": {
+        "d_e": 2.5913501413345568,
+        "n_severe": 6
+      },
+      "Germany": {
+        "d_e": -0.5983712820493619,
+        "n_severe": 5
+      },
+      "Greece": {
+        "d_e": -5.450320615478666,
+        "n_severe": 1
+      },
+      "Hungary": {
+        "d_e": -3.1706128587341684,
+        "n_severe": 3
+      },
+      "Iceland": {
+        "d_e": -1.2555674563245471,
+        "n_severe": 2
+      },
+      "Israel": {
+        "d_e": 2.3024935404256928,
+        "n_severe": 4
+      },
+      "Italy": {
+        "d_e": -2.2069729409565926,
+        "n_severe": 3
+      },
+      "Latvia": {
+        "d_e": 0.8713705138818129,
+        "n_severe": 4
+      },
+      "Lithuania": {
+        "d_e": -0.4725579810674836,
+        "n_severe": 3
+      },
+      "Luxembourg": {
+        "d_e": -0.2048423452885153,
+        "n_severe": 3
+      },
+      "Netherlands": {
+        "d_e": -1.3458036249420964,
+        "n_severe": 6
+      },
+      "New Zealand": {
+        "d_e": -2.895376249321535,
+        "n_severe": 1
+      },
+      "Northern Ireland": {
+        "d_e": -5.1496132955675336,
+        "n_severe": 2
+      },
+      "Norway": {
+        "d_e": -2.025214884276813,
+        "n_severe": 6
+      },
+      "Poland": {
+        "d_e": 0.06701951084552871,
+        "n_severe": 5
+      },
+      "Portugal": {
+        "d_e": 1.953137843129415,
+        "n_severe": 6
+      },
+      "Russia": {
+        "d_e": -1.3814892375184757,
+        "n_severe": 3
+      },
+      "S.Korea": {
+        "d_e": 1.2523559630508552,
+        "n_severe": 3
+      },
+      "Scotland": {
+        "d_e": -6.802055464537088,
+        "n_severe": 3
+      },
+      "Slovakia": {
+        "d_e": -1.538400189666413,
+        "n_severe": 4
+      },
+      "Slovenia": {
+        "d_e": 1.1949593384708619,
+        "n_severe": 5
+      },
+      "Spain": {
+        "d_e": -0.8322549240527906,
+        "n_severe": 3
+      },
+      "Sweden": {
+        "d_e": 0.9484394095762223,
+        "n_severe": 4
+      },
+      "Switzerland": {
+        "d_e": -3.4482632602411094,
+        "n_severe": 6
+      },
+      "USA": {
+        "d_e": -1.6938619308075837,
+        "n_severe": 2
+      }
+    }
+  },
+  "model_B": {
+    "without_next_C3": {
+      "coef_C3_z": -0.13003688971474553,
+      "se": 0.20813280201215528,
+      "p": 0.5321164754077968,
+      "n_obs": 467,
+      "n_entities": 37
+    },
+    "with_next_C3": {
+      "coef_C3_z": 0.013464810334022831,
+      "p": 0.9513887571455398,
+      "coef_next_C3_z": 0.921430996010034,
+      "p_next": 3.828408889399507e-06,
+      "n_obs": 462,
+      "n_entities": 37
+    }
+  },
+  "lag_bands": {
+    "lag_0_13": {
+      "estimate": -0.5877734958829427,
+      "ci_lo": -1.1868456993424517,
+      "ci_hi": 0.011298707576566258,
+      "perm_p": 0.0613,
+      "n_entities": 37
+    },
+    "lag_14_25": {
+      "estimate": -1.1100186786088528,
+      "ci_lo": -1.7937886918176094,
+      "ci_hi": -0.4262486654000963,
+      "perm_p": 0.0009,
+      "n_entities": 37
+    },
+    "lag_26_52": {
+      "estimate": -0.518635156781787,
+      "ci_lo": -1.3624674514081137,
+      "ci_hi": 0.32519713784453985,
+      "perm_p": 0.269,
+      "n_entities": 37
+    },
+    "lag_26_52_in_next_window": {
+      "estimate": -0.5190057025478523,
+      "ci_lo": -1.3635583204676536,
+      "ci_hi": 0.325546915371949,
+      "perm_p": 0.2682,
+      "n_entities": 37
+    },
+    "lag_26_52_out_next_window": {
+      "estimate": -2.3956517398312975,
+      "ci_lo": -29.582319104205514,
+      "ci_hi": 24.79101562454292,
+      "perm_p": 0.6484,
+      "n_entities": 2
+    }
+  },
+  "age_gradient": {
+    "D0_14": {
+      "estimate": -1.85128104154749,
+      "ci_lo": -6.699666315019998,
+      "ci_hi": 2.997104231925018,
+      "perm_p": 0.487,
+      "n_entities": 37
+    },
+    "D15_64": {
+      "estimate": 0.22850833033632215,
+      "ci_lo": -0.7104644927142533,
+      "ci_hi": 1.1674811533868976,
+      "perm_p": 0.6539,
+      "n_entities": 37
+    },
+    "D65_74": {
+      "estimate": 0.9061326709545696,
+      "ci_lo": -1.0005107868395826,
+      "ci_hi": 2.812776128748722,
+      "perm_p": 0.4054,
+      "n_entities": 37
+    },
+    "D75_84": {
+      "estimate": -1.5018368215458946,
+      "ci_lo": -3.1897716740146143,
+      "ci_hi": 0.18609803092282529,
+      "perm_p": 0.0868,
+      "n_entities": 37
+    },
+    "D85p": {
+      "estimate": -0.767088467461281,
+      "ci_lo": -2.0495853961971857,
+      "ci_hi": 0.5154084612746239,
+      "perm_p": 0.3361,
+      "n_entities": 37
+    }
+  },
+  "sensitivity": [
+    {
+      "variant": "main_C3_2harmonics",
+      "A_estimate": -0.518635156781787,
+      "A_se": 0.41607158949160605,
+      "A_ci_lo": -1.3624674514081137,
+      "A_ci_hi": 0.32519713784453985,
+      "A_perm_p": 0.269,
+      "A_n_entities": 37,
+      "A_n_seasons": 467,
+      "A_n_severe": 134,
+      "B_coef_no_next": -0.13003688971474553,
+      "B_p_no_next": 0.5321164754077968,
+      "B_n_obs_no_next": 467,
+      "B_coef_with_next": 0.013464810334022831,
+      "B_p_with_next": 0.9513887571455398,
+      "B_coef_next": 0.921430996010034,
+      "B_p_next": 3.828408889399507e-06,
+      "B_n_obs_with_next": 462
+    },
+    {
+      "variant": "C2_positivity",
+      "A_estimate": 1.525343504869398,
+      "A_se": 0.47698646745853773,
+      "A_ci_lo": 0.5579701116678808,
+      "A_ci_hi": 2.492716898070915,
+      "A_perm_p": 0.0009,
+      "A_n_entities": 37,
+      "A_n_seasons": 467,
+      "A_n_severe": 134,
+      "B_coef_no_next": 0.7680978195639632,
+      "B_p_no_next": 1.6375167867148674e-05,
+      "B_n_obs_no_next": 467,
+      "B_coef_with_next": 1.0322156938493259,
+      "B_p_with_next": 1.2380921061358692e-06,
+      "B_coef_next": 1.4576241732634951,
+      "B_p_next": 6.019109812402538e-10,
+      "B_n_obs_with_next": 462
+    },
+    {
+      "variant": "C1_positive",
+      "A_estimate": -0.09027090020515403,
+      "A_se": 0.47803362248433245,
+      "A_ci_lo": -1.0597680222325818,
+      "A_ci_hi": 0.8792262218222738,
+      "A_perm_p": 0.8488,
+      "A_n_entities": 37,
+      "A_n_seasons": 467,
+      "A_n_severe": 135,
+      "B_coef_no_next": -0.09149333052142361,
+      "B_p_no_next": 0.6630462931360244,
+      "B_n_obs_no_next": 467,
+      "B_coef_with_next": 0.051725114198457614,
+      "B_p_with_next": 0.8147617257512355,
+      "B_coef_next": 0.9450423760111646,
+      "B_p_next": 1.380020374677843e-06,
+      "B_n_obs_with_next": 462
+    },
+    {
+      "variant": "COVID_included",
+      "A_estimate": -0.9353383890833703,
+      "A_se": 0.8012151095534042,
+      "A_ci_lo": -2.5602779462635237,
+      "A_ci_hi": 0.6896011680967832,
+      "A_perm_p": 0.2339,
+      "A_n_entities": 37,
+      "A_n_seasons": 533,
+      "A_n_severe": 146,
+      "B_coef_no_next": -0.5923441207772795,
+      "B_p_no_next": 0.02981978803551782,
+      "B_n_obs_no_next": 533,
+      "B_coef_with_next": -0.4564798562304075,
+      "B_p_with_next": 0.13766131285102437,
+      "B_coef_next": 0.6613818890111507,
+      "B_p_next": 0.05161828754063329,
+      "B_n_obs_with_next": 528
+    },
+    {
+      "variant": "baseline_3_harmonics",
+      "A_estimate": -0.5180284466337784,
+      "A_se": 0.43235324420451987,
+      "A_ci_lo": -1.3948814675094008,
+      "A_ci_hi": 0.3588245742418439,
+      "A_perm_p": 0.2697,
+      "A_n_entities": 37,
+      "A_n_seasons": 467,
+      "A_n_severe": 134,
+      "B_coef_no_next": -0.12402638013173939,
+      "B_p_no_next": 0.5536944816815086,
+      "B_n_obs_no_next": 467,
+      "B_coef_with_next": 0.0206860910215321,
+      "B_p_with_next": 0.9255987985471104,
+      "B_coef_next": 0.9340997033981914,
+      "B_p_next": 2.3001662281718383e-06,
+      "B_n_obs_with_next": 462
+    }
+  ],
+  "placebo": [
+    {
+      "placebo": "B_Victoria_total_pc100k",
+      "A_estimate": 0.7437331271461716,
+      "A_se": 0.8138952078156408,
+      "A_ci_lo": -0.948854615184747,
+      "A_ci_hi": 2.43632086947709,
+      "A_perm_p": 0.2153,
+      "A_n_entities": 22,
+      "A_n_seasons": 306,
+      "A_n_severe": 87
+    },
+    {
+      "placebo": "INF_B_total_pc100k_reference",
+      "A_estimate": -0.3551039695127913,
+      "A_se": 0.532608823139829,
+      "A_ci_lo": -1.4352847285919361,
+      "A_ci_hi": 0.7250767895663535,
+      "A_perm_p": 0.4511,
+      "A_n_entities": 37,
+      "A_n_seasons": 467,
+      "A_n_severe": 134
+    }
+  ],
+  "coverage": {
+    "entities": 37,
+    "entity_seasons": 467,
+    "severe_seasons": 134,
+    "n_avail_26_52_mean": 24.635974304068522,
+    "n_avail_26_52_min": 7,
+    "per_entity": {
+      "Australia": {
+        "n_seasons": 6,
+        "n_severe": 2,
+        "season_min": 2013,
+        "season_max": 2018,
+        "n_avail_mean": 23.333333333333332
+      },
+      "Austria": {
+        "n_seasons": 9,
+        "n_severe": 3,
+        "season_min": 2010,
+        "season_max": 2022,
+        "n_avail_mean": 22.88888888888889
+      },
+      "Belgium": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2003,
+        "season_max": 2022,
+        "n_avail_mean": 25.46153846153846
+      },
+      "Bulgaria": {
+        "n_seasons": 9,
+        "n_severe": 3,
+        "season_min": 2007,
+        "season_max": 2018,
+        "n_avail_mean": 25.0
+      },
+      "Canada": {
+        "n_seasons": 12,
+        "n_severe": 3,
+        "season_min": 2008,
+        "season_max": 2022,
+        "n_avail_mean": 23.083333333333332
+      },
+      "Chile": {
+        "n_seasons": 6,
+        "n_severe": 2,
+        "season_min": 2015,
+        "season_max": 2023,
+        "n_avail_mean": 27.0
+      },
+      "Croatia": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2000,
+        "season_max": 2016,
+        "n_avail_mean": 26.153846153846153
+      },
+      "Czech Republic": {
+        "n_seasons": 14,
+        "n_severe": 4,
+        "season_min": 2003,
+        "season_max": 2018,
+        "n_avail_mean": 24.857142857142858
+      },
+      "Denmark": {
+        "n_seasons": 17,
+        "n_severe": 5,
+        "season_min": 2005,
+        "season_max": 2024,
+        "n_avail_mean": 24.0
+      },
+      "England and Wales": {
+        "n_seasons": 10,
+        "n_severe": 3,
+        "season_min": 2008,
+        "season_max": 2018,
+        "n_avail_mean": 24.4
+      },
+      "Estonia": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2008,
+        "season_max": 2023,
+        "n_avail_mean": 23.923076923076923
+      },
+      "Finland": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2007,
+        "season_max": 2022,
+        "n_avail_mean": 25.384615384615383
+      },
+      "France": {
+        "n_seasons": 22,
+        "n_severe": 6,
+        "season_min": 1998,
+        "season_max": 2023,
+        "n_avail_mean": 24.5
+      },
+      "Germany": {
+        "n_seasons": 18,
+        "n_severe": 5,
+        "season_min": 1999,
+        "season_max": 2018,
+        "n_avail_mean": 25.61111111111111
+      },
+      "Greece": {
+        "n_seasons": 3,
+        "n_severe": 1,
+        "season_min": 2013,
+        "season_max": 2017,
+        "n_avail_mean": 24.0
+      },
+      "Hungary": {
+        "n_seasons": 10,
+        "n_severe": 3,
+        "season_min": 2009,
+        "season_max": 2018,
+        "n_avail_mean": 25.1
+      },
+      "Iceland": {
+        "n_seasons": 8,
+        "n_severe": 2,
+        "season_min": 1999,
+        "season_max": 2012,
+        "n_avail_mean": 26.0
+      },
+      "Israel": {
+        "n_seasons": 16,
+        "n_severe": 4,
+        "season_min": 1998,
+        "season_max": 2017,
+        "n_avail_mean": 24.5625
+      },
+      "Italy": {
+        "n_seasons": 11,
+        "n_severe": 3,
+        "season_min": 2009,
+        "season_max": 2022,
+        "n_avail_mean": 22.818181818181817
+      },
+      "Latvia": {
+        "n_seasons": 16,
+        "n_severe": 4,
+        "season_min": 2000,
+        "season_max": 2018,
+        "n_avail_mean": 25.5
+      },
+      "Lithuania": {
+        "n_seasons": 10,
+        "n_severe": 3,
+        "season_min": 2010,
+        "season_max": 2023,
+        "n_avail_mean": 23.2
+      },
+      "Luxembourg": {
+        "n_seasons": 12,
+        "n_severe": 3,
+        "season_min": 2006,
+        "season_max": 2022,
+        "n_avail_mean": 25.25
+      },
+      "Netherlands": {
+        "n_seasons": 24,
+        "n_severe": 6,
+        "season_min": 1996,
+        "season_max": 2022,
+        "n_avail_mean": 24.958333333333332
+      },
+      "New Zealand": {
+        "n_seasons": 3,
+        "n_severe": 1,
+        "season_min": 2016,
+        "season_max": 2018,
+        "n_avail_mean": 27.0
+      },
+      "Northern Ireland": {
+        "n_seasons": 6,
+        "n_severe": 2,
+        "season_min": 2013,
+        "season_max": 2018,
+        "n_avail_mean": 23.166666666666668
+      },
+      "Norway": {
+        "n_seasons": 21,
+        "n_severe": 6,
+        "season_min": 2000,
+        "season_max": 2023,
+        "n_avail_mean": 24.761904761904763
+      },
+      "Poland": {
+        "n_seasons": 17,
+        "n_severe": 5,
+        "season_min": 2002,
+        "season_max": 2022,
+        "n_avail_mean": 24.41176470588235
+      },
+      "Portugal": {
+        "n_seasons": 22,
+        "n_severe": 6,
+        "season_min": 1998,
+        "season_max": 2023,
+        "n_avail_mean": 24.5
+      },
+      "Russia": {
+        "n_seasons": 9,
+        "n_severe": 3,
+        "season_min": 2004,
+        "season_max": 2012,
+        "n_avail_mean": 26.11111111111111
+      },
+      "S.Korea": {
+        "n_seasons": 10,
+        "n_severe": 3,
+        "season_min": 2009,
+        "season_max": 2018,
+        "n_avail_mean": 25.1
+      },
+      "Scotland": {
+        "n_seasons": 9,
+        "n_severe": 3,
+        "season_min": 2010,
+        "season_max": 2018,
+        "n_avail_mean": 25.0
+      },
+      "Slovakia": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2000,
+        "season_max": 2018,
+        "n_avail_mean": 25.307692307692307
+      },
+      "Slovenia": {
+        "n_seasons": 19,
+        "n_severe": 5,
+        "season_min": 2000,
+        "season_max": 2018,
+        "n_avail_mean": 25.157894736842106
+      },
+      "Spain": {
+        "n_seasons": 11,
+        "n_severe": 3,
+        "season_min": 2009,
+        "season_max": 2022,
+        "n_avail_mean": 23.454545454545453
+      },
+      "Sweden": {
+        "n_seasons": 13,
+        "n_severe": 4,
+        "season_min": 2008,
+        "season_max": 2023,
+        "n_avail_mean": 23.923076923076923
+      },
+      "Switzerland": {
+        "n_seasons": 21,
+        "n_severe": 6,
+        "season_min": 1998,
+        "season_max": 2023,
+        "n_avail_mean": 24.428571428571427
+      },
+      "USA": {
+        "n_seasons": 8,
+        "n_severe": 2,
+        "season_min": 2013,
+        "season_max": 2023,
+        "n_avail_mean": 21.5
+      }
+    }
+  },
+  "placebo_exposure_diagnostics": {
+    "ah3_crosscheck_maxdiff": 0.0,
+    "inf_b_pos_but_bvic0": 425,
+    "usable_seasons_total": 742
+  },
+  "notes": [
+    "Multi-country main line: 37 HMD STMF entities; the US arm is produced separately by us_baseline.py/us_main.py",
+    "severe = top within-entity C3 quartile (computed over eligible seasons)",
+    "The three COVID seasons (2019/20-2021/22) are excluded from the main analysis; SH seasons 2020 and 2021 are excluded under the same rule",
+    "Structural fact: lags 26-52 fall almost entirely within the next season window by construction (in_next ~= main estimate; out_next covers only 2 entities, 9 events); see diagnostics.md section 7b",
+    "Wording discipline: the lag 0-13 band is negative in sign and not significant; the phrase 'marginally significant' is not used",
+    "P1 correction (2026-11-29): eligible_main now also requires & ~covid_main_excl, removing 17 season=2021 seasons previously missed; pre-correction outputs were archived for audit",
+    "All numbers come from actual pipeline runs; none are fabricated"
+  ]
+}

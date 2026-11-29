@@ -1,0 +1,2 @@
+analysis,d,ci_lo,ci_hi,p_perm_10k,p_exact,p_t,n,n_severe,mean_severe,mean_non_severe,severe_seasons,non_severe_seasons,threshold,note
+placebo_BV,9.01800044899661,2.382522641200917,15.653478256792301,0.0722,0.07142857142857142,0.018019115054041718,8,2,9.283867876418416,0.26586742742180575,"[2023, 2024]","[2014, 2015, 2016, 2017, 2018, 2022]",0.8888136034551403,"pseudo-exposure = B/Victoria season total per 100,000 (valid seasons [2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025] ); severe = BV 75th percentile; outcome = all-cause lags 26-52"

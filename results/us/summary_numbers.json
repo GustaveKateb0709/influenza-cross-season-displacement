@@ -1,0 +1,504 @@
+{
+  "main_estimate": {
+    "description": "USA within-country season pairing: C3-severe (75th percentile over 9 seasons) vs the rest, difference in mean all-cause pct_dev over lags 26-52 (percentage points; negative = forward displacement of deaths)",
+    "d": -2.3187383716882315,
+    "ci95_lo": -65.22841515962347,
+    "ci95_hi": 60.590938416247006,
+    "p_perm_10k": 0.7528,
+    "p_perm_exact": 0.75,
+    "p_welch_t": 0.7972356852492575,
+    "n_seasons": 8,
+    "n_severe": 2,
+    "severe_seasons": [
+      2014,
+      2024
+    ],
+    "non_severe_seasons": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2022,
+      2023
+    ],
+    "mean_severe": 0.7813137609047844,
+    "mean_non_severe": 3.100052132593016,
+    "c3_threshold": 11.56604781937428
+  },
+  "bands": {
+    "0_13": {
+      "d": -1.093518062885623,
+      "p_perm_10k": 0.4708,
+      "p_exact": 0.4642857142857143,
+      "n": 8,
+      "n_severe": 2
+    },
+    "14_25": {
+      "d": -2.044447537373428,
+      "p_perm_10k": 0.3249,
+      "p_exact": 0.32142857142857145,
+      "n": 8,
+      "n_severe": 2
+    },
+    "26_52": {
+      "d": -2.3187383716882315,
+      "p_perm_10k": 0.7451,
+      "p_exact": 0.75,
+      "n": 8,
+      "n_severe": 2
+    }
+  },
+  "window_split": {
+    "lag26_52": {
+      "inside_d": -2.3187383716882315,
+      "inside_n": 8,
+      "outside_d": NaN,
+      "outside_n": 0
+    },
+    "lag0_52": {
+      "inside_d": -2.3380534409724065,
+      "inside_n": 8,
+      "outside_d": -1.2629449254343883,
+      "outside_n": 8
+    },
+    "lag14_25": {
+      "inside_d": -2.430620803365349,
+      "inside_n": 8,
+      "outside_d": -1.6582742713815068,
+      "outside_n": 8
+    }
+  },
+  "model_B": {
+    "terms": [
+      {
+        "term": "const",
+        "coef": 2.3435334054354016,
+        "se": 2.092241106020163,
+        "t": 1.120106759537501,
+        "p": 0.3135678118101779,
+        "ci_lo": -3.0347435774716622,
+        "ci_hi": 7.721810388342465
+      },
+      {
+        "term": "C3_z",
+        "coef": -2.042419825975129,
+        "se": 2.243360917841241,
+        "t": -0.9104285492949235,
+        "p": 0.40434938768088535,
+        "ci_lo": -7.809162652154233,
+        "ci_hi": 3.7243230002039756
+      },
+      {
+        "term": "next_C3_z",
+        "coef": 1.9819126729221412,
+        "se": 2.315940892045438,
+        "t": 0.8557699722516308,
+        "p": 0.43121419367924246,
+        "ci_lo": -3.971402916577224,
+        "ci_hi": 7.935228262421507
+      }
+    ],
+    "r2": 0.3007737961034429,
+    "n": 8,
+    "terms_no_next_C3": [
+      {
+        "term": "const",
+        "coef": 2.2979222145351597,
+        "se": 2.0443780036506163,
+        "t": 1.1240202205422838,
+        "p": 0.30395340048264174,
+        "ci_lo": -2.704490550817647,
+        "ci_hi": 7.300334979887966
+      },
+      {
+        "term": "C3_z",
+        "coef": -2.5692253603460657,
+        "se": 2.108580967414749,
+        "t": -1.218461799688961,
+        "p": 0.26878010672201536,
+        "ci_lo": -7.72873711861196,
+        "ci_hi": 2.590286397919829
+      }
+    ],
+    "r2_no_next_C3": 0.19835921846156135,
+    "terms_3harmonics": [
+      {
+        "term": "const",
+        "coef": 2.383661571498841,
+        "se": 2.074262498020274,
+        "t": 1.1491610024159744,
+        "p": 0.30247400264243907,
+        "ci_lo": -2.948399928253682,
+        "ci_hi": 7.7157230712513645
+      },
+      {
+        "term": "C3_z",
+        "coef": -2.0522218067151035,
+        "se": 2.2240837387302452,
+        "t": -0.922726860943977,
+        "p": 0.3984899538202875,
+        "ci_lo": -7.769411066429175,
+        "ci_hi": 3.6649674529989675
+      },
+      {
+        "term": "next_C3_z",
+        "coef": 1.9543646141586353,
+        "se": 2.2960400339038065,
+        "t": 0.8511892585930905,
+        "p": 0.4335267949787135,
+        "ci_lo": -3.9477941908882777,
+        "ci_hi": 7.856523419205548
+      }
+    ],
+    "r2_3harmonics": 0.30269118989198174,
+    "terms_postcovid_step": [
+      {
+        "term": "const",
+        "coef": 2.4109351900043303,
+        "se": 1.9092378991206083,
+        "t": 1.262773586840489,
+        "p": 0.2623582094877965,
+        "ci_lo": -2.496917073383544,
+        "ci_hi": 7.318787453392204
+      },
+      {
+        "term": "C3_z",
+        "coef": -2.0378638455115605,
+        "se": 2.047139631003509,
+        "t": -0.9954689043426893,
+        "p": 0.3652127604657119,
+        "ci_lo": -7.3002037959804085,
+        "ci_hi": 3.224476104957288
+      },
+      {
+        "term": "next_C3_z",
+        "coef": 1.6475888239903806,
+        "se": 2.1133712125689055,
+        "t": 0.7796021892375719,
+        "p": 0.47089760781614315,
+        "ci_lo": -3.78500482699594,
+        "ci_hi": 7.080182474976701
+      }
+    ],
+    "r2_postcovid_step": 0.3045436071074865,
+    "small_sample_note": "OLS on n=8 seasons, df=5; coefficients and CIs are exploratory only"
+  },
+  "baseline_step_sensitivity": {
+    "per_season_y_26_52": {
+      "2014": -5.845890236710989,
+      "2015": -1.2122419520763246,
+      "2016": 1.118266928092891,
+      "2017": -0.40717483642206276,
+      "2018": 1.4759827729115482,
+      "2022": 8.653067969605937,
+      "2023": 9.907624788400016,
+      "2024": 7.009363480367534
+    },
+    "d": -2.674184323257062,
+    "p_perm_10k": 0.6468,
+    "p_exact": 0.6428571428571429
+  },
+  "pi_outcome": {
+    "lag26_52_d": -16.765908171062193,
+    "lag26_52_p_perm": 0.498,
+    "lag26_52_p_exact": 0.5,
+    "lag26_52_severe_seasons": [
+      2014
+    ],
+    "lag26_52_n": 4,
+    "lag26_52_n_severe": 1,
+    "lag0_13_d": -1.309802437224802,
+    "lag0_13_p_perm": 0.6656,
+    "direction_consistent_with_allcause": true,
+    "note": "UCD definition on the Socrata segment (J10 2014-2019 + J09-J18 2020-2023-07); the 26-52 band of season 2022/23 is excluded by the 2023-07-22 tail cut"
+  },
+  "age_gradient": [
+    {
+      "age_group": "Under 25 years",
+      "series": "age_Under 25 years",
+      "lag26_52_d": 4.268655906146798,
+      "lag26_52_p_perm": 0.5956,
+      "lag26_52_p_exact": 0.6,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": 1.0844906876792884,
+      "lag0_13_p_perm": 1.0,
+      "lag0_13_p_exact": 1.0,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    },
+    {
+      "age_group": "25-44 years",
+      "series": "age_25-44 years",
+      "lag26_52_d": -9.22665497752764,
+      "lag26_52_p_perm": 0.1985,
+      "lag26_52_p_exact": 0.2,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": -2.514120632347106,
+      "lag0_13_p_perm": 0.8333,
+      "lag0_13_p_exact": 0.8333333333333334,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    },
+    {
+      "age_group": "45-64 years",
+      "series": "age_45-64 years",
+      "lag26_52_d": -1.2704258228329177,
+      "lag26_52_p_perm": 0.4008,
+      "lag26_52_p_exact": 0.4,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": -0.4442912933651854,
+      "lag0_13_p_perm": 0.6692,
+      "lag0_13_p_exact": 0.6666666666666666,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    },
+    {
+      "age_group": "65-74 years",
+      "series": "age_65-74 years",
+      "lag26_52_d": -9.644102185083248,
+      "lag26_52_p_perm": 0.1984,
+      "lag26_52_p_exact": 0.2,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": -0.6445569536613376,
+      "lag0_13_p_perm": 0.3338,
+      "lag0_13_p_exact": 0.3333333333333333,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    },
+    {
+      "age_group": "75-84 years",
+      "series": "age_75-84 years",
+      "lag26_52_d": -8.123672490948097,
+      "lag26_52_p_perm": 0.1974,
+      "lag26_52_p_exact": 0.2,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": 2.1459009831294305,
+      "lag0_13_p_perm": 0.5083,
+      "lag0_13_p_exact": 0.5,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    },
+    {
+      "age_group": "85 years and older",
+      "series": "age_85 years and older",
+      "lag26_52_d": -5.782572649968693,
+      "lag26_52_p_perm": 0.2003,
+      "lag26_52_p_exact": 0.2,
+      "lag26_52_n": 5,
+      "lag26_52_n_severe": 1,
+      "lag0_13_d": -0.9017061076955917,
+      "lag0_13_p_perm": 0.3419,
+      "lag0_13_p_exact": 0.3333333333333333,
+      "lag0_13_n": 6,
+      "lag0_13_n_severe": 1,
+      "seasons_26_52": "[2014, 2015, 2016, 2017, 2018]",
+      "seasons_0_13": "[2014, 2015, 2016, 2017, 2018, 2022]"
+    }
+  ],
+  "states": {
+    "per_state": [
+      {
+        "state": "California",
+        "d": -2.5522946754432496,
+        "p_perm_10k": 0.5666,
+        "p_exact": 0.5714285714285714,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Texas",
+        "d": -1.8675385038910277,
+        "p_perm_10k": 0.8542,
+        "p_exact": 0.8571428571428571,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Florida",
+        "d": -2.0977964115251466,
+        "p_perm_10k": 0.7409,
+        "p_exact": 0.75,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "New York",
+        "d": -1.7567434490343832,
+        "p_perm_10k": 0.5771,
+        "p_exact": 0.5714285714285714,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Pennsylvania",
+        "d": -3.182736881027625,
+        "p_perm_10k": 0.2193,
+        "p_exact": 0.21428571428571427,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Illinois",
+        "d": -2.987418148593865,
+        "p_perm_10k": 0.5421,
+        "p_exact": 0.5357142857142857,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Ohio",
+        "d": -3.6109924787290884,
+        "p_perm_10k": 0.2849,
+        "p_exact": 0.2857142857142857,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Georgia",
+        "d": -2.1953435664802856,
+        "p_perm_10k": 0.8205,
+        "p_exact": 0.8214285714285714,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "North Carolina",
+        "d": -1.7101839041062812,
+        "p_perm_10k": 0.899,
+        "p_exact": 0.8928571428571429,
+        "n": 8,
+        "n_severe": 2
+      },
+      {
+        "state": "Michigan",
+        "d": -1.8113364181600495,
+        "p_perm_10k": 0.7869,
+        "p_exact": 0.7857142857142857,
+        "n": 8,
+        "n_severe": 2
+      }
+    ],
+    "n_negative": 10,
+    "n_states": 10,
+    "mean_d": -2.3772384436991
+  },
+  "sensitivity": [
+    {
+      "analysis": "exposure_C2",
+      "d": -3.5742584171613507,
+      "p_perm_10k": 0.4706,
+      "p_exact": 0.4642857142857143,
+      "n": 8,
+      "n_severe": 2,
+      "note": "severe = C2 75th percentile over the 9-season entity set; outcome as in the main analysis"
+    },
+    {
+      "analysis": "exposure_C1",
+      "d": -2.3187383716882315,
+      "p_perm_10k": 0.7477,
+      "p_exact": 0.75,
+      "n": 8,
+      "n_severe": 2,
+      "note": "severe = C1 75th percentile over the 9-season entity set; outcome as in the main analysis"
+    },
+    {
+      "analysis": "covid_included",
+      "d": -8.22084338384268,
+      "p_perm_10k": 0.2913,
+      "p_exact": 0.2909090909090909,
+      "n": 11,
+      "n_severe": 2,
+      "note": "event set includes 2019/20-2021/22; COVID-period outcome weeks use expected values extrapolated from the non-COVID baseline (COVID weeks are never in the baseline fit sample). The three COVID-season outcome windows fall almost entirely inside the COVID period, so their large positive deviations all enter the non-severe group, mechanically pushing d negative; this is not evidence of harvesting and only illustrates how dominant COVID handling is"
+    },
+    {
+      "analysis": "baseline_3harmonics",
+      "d": -2.3832357035758496,
+      "p_perm_10k": 0.6764,
+      "p_exact": 0.6785714285714286,
+      "n": 8,
+      "n_severe": 2,
+      "note": "full pipeline recomputed after refitting the baseline with 3 harmonics"
+    },
+    {
+      "analysis": "baseline_postcovid_step",
+      "d": -2.674184323257062,
+      "p_perm_10k": 0.6468,
+      "p_exact": 0.6428571428571429,
+      "n": 8,
+      "n_severe": 2,
+      "note": "baseline adds a post-COVID step dummy (>=2023-01-07 = 1) to absorb the level shift across the COVID discontinuity; a sensitivity variant that departs from the spec section 2 functional form"
+    },
+    {
+      "analysis": "state_level_pooled",
+      "d": -2.3772384436991,
+      "p_perm_10k": NaN,
+      "p_exact": NaN,
+      "n": 10,
+      "n_severe": NaN,
+      "note": "mean of the 10 state-level d values with 2.5/97.5 percentiles; 10/10 states negative"
+    },
+    {
+      "analysis": "outcome_PI_lag26_52",
+      "d": -16.765908171062193,
+      "p_perm_10k": 0.498,
+      "p_exact": 0.5,
+      "n": 4,
+      "n_severe": 1,
+      "note": "P&I as an independent outcome (UCD definition, Socrata segment)"
+    }
+  ],
+  "placebo": {
+    "d": 9.01800044899661,
+    "p_perm_10k": 0.0722,
+    "p_exact": 0.07142857142857142,
+    "threshold": 0.8888136034551403,
+    "n_seasons": 8,
+    "n_severe": 2,
+    "note": "pseudo-exposure = B/Victoria season total per 100,000 (valid seasons [2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025]); severe = BV 75th percentile; outcome = all-cause lags 26-52"
+  },
+  "data_coverage": {
+    "allcause_series": "2014-01-04..2026-10-24 (Socrata + WONDER; overlapping weeks follow WONDER; tail weeks truncated at 2026-10-24)",
+    "age_series": "2015-01-10..2023-07-22 (y5bj Unweighted; tail cut as recommended in the download verification report)",
+    "pi_series": "J10 2014-2019 + J09-J18 2020-2023-07-22 (UCD; piecewise baselines)",
+    "season_window": "NH MMWR W40-W20 (inherited from the exposure panel definition; FluNet uses ISO weeks, so window boundaries can differ from MMWR weeks by up to 1 week - see diagnostics)",
+    "covid_excluded": "2020-03-01..2022-12-31 (excluded from both baseline fitting and outcomes)",
+    "main_seasons": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2022,
+      2023,
+      2024
+    ],
+    "seasons_with_c3_usable_non_covid": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "generated_by": "code/us_main.py (depends on code/us_baseline.py)",
+  "seed": 20261129
+}

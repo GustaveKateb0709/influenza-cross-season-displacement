@@ -1,0 +1,177 @@
+{
+  "generated": "2026-11-29",
+  "inputs": {
+    "event_panel_md5": "0ad4421dde9e6dfe889b4a3b09820f0b"
+  },
+  "notes": [
+    "Read-only with respect to event_panel.csv; no delivered contract file was modified",
+    "Estimator reuses stmf_main.model_A (pooled with weights = number of severe seasons, entity-level t interval, within-entity label permutation with 10,000 draws, seed 20261129)"
+  ],
+  "item1_pre_pandemic": {
+    "definition": "Season window ends before 2020-03-01 (NH season<=2018, SH season<=2019)",
+    "severe_recomputed_within_subsample": {
+      "analysis": "pre_pandemic_severe_recomputed",
+      "estimate": -0.8010046929491629,
+      "se": 0.3697106978334225,
+      "ci_lo": -1.550812741323423,
+      "ci_hi": -0.051196644574902805,
+      "perm_p": 0.0786,
+      "n_entities": 37,
+      "n_seasons": 438,
+      "n_severe": 122
+    },
+    "severe_frozen_from_main": {
+      "analysis": "pre_pandemic_severe_frozen",
+      "estimate": -0.8386665802814355,
+      "se": 0.3811473751749603,
+      "ci_lo": -1.6116692853632175,
+      "ci_hi": -0.06566387519965355,
+      "perm_p": 0.0639,
+      "n_entities": 37,
+      "n_seasons": 438,
+      "n_severe": 124
+    },
+    "n_entities_skipped_frozen_labels": 0
+  },
+  "item2_era_step": {
+    "reproduced_main_B": {
+      "coef_C3_z": -0.13003688971474558,
+      "se": 0.20813280201215528,
+      "p": 0.5321164754077967,
+      "n_obs": 467,
+      "n_entities": 37,
+      "n_obs_era1": null,
+      "n_obs_era2": null,
+      "r2": 0.23898484175441992,
+      "label": "B_no_next_C3_reproduced"
+    },
+    "era_step": {
+      "coef_C3_z": -0.2425400567505659,
+      "se": 0.19514958334920743,
+      "p": 0.21392614090090167,
+      "n_obs": 467,
+      "n_entities": 37,
+      "n_obs_era1": 438,
+      "n_obs_era2": 29,
+      "r2": 0.34533542363697056,
+      "label": "B_era_step_entityFE",
+      "n_era2_entities": 19
+    },
+    "definition": "Entity x post-2020 (season>=2020) step dummies + entity FE = era-specific entity fixed effects"
+  },
+  "item3_pure_gap": {
+    "definition": "Weeks inside the next season window are dropped from the 14-25 band (NH drops lag>=20, SH drops lag>=26; for SH, lags 14-25 are all pure inter-season gap weeks); main-analysis severe labels retained",
+    "band_14_25_full": {
+      "analysis": "band_14_25_full",
+      "estimate": -1.1100186786088528,
+      "se": 0.33714907340497957,
+      "ci_lo": -1.7937886918176094,
+      "ci_hi": -0.4262486654000963,
+      "perm_p": 0.0009,
+      "n_entities": 37,
+      "n_seasons": 454,
+      "n_severe": 131
+    },
+    "pure_gap": {
+      "analysis": "pure_gap_14_19_NH_14_25_SH",
+      "estimate": -1.0639830558451435,
+      "se": 0.3898268971991391,
+      "ci_lo": -1.8545886474755402,
+      "ci_hi": -0.27337746421474685,
+      "perm_p": 0.0012,
+      "n_entities": 37,
+      "n_seasons": 454,
+      "n_severe": 131
+    },
+    "gap_weeks_mean_per_event": 6.115631691648822
+  },
+  "item4_c2_flip": {
+    "c3_selected": {
+      "c3_value": {
+        "n": 134,
+        "min": 0.0473537974522867,
+        "q25": 1.6010255651459735,
+        "median": 3.3081669674960494,
+        "q75": 7.909089472287839,
+        "max": 50.528017785862254,
+        "mean": 6.827455560564914
+      },
+      "c3_within_entity_pct": {
+        "n": 134,
+        "min": 0.7619047619047619,
+        "q25": 0.8259803921568627,
+        "median": 0.9,
+        "q75": 1.0,
+        "max": 1.0,
+        "mean": 0.8958795537159522
+      },
+      "c2_value": {
+        "n": 134,
+        "min": 0.0024326686112611,
+        "q25": 0.040776576236752925,
+        "median": 0.11622033964381451,
+        "q75": 0.17165285144151388,
+        "max": 0.3457308736514052,
+        "mean": 0.11872680037074178
+      }
+    },
+    "c2_selected": {
+      "c3_value": {
+        "n": 134,
+        "min": 0.0392358283588406,
+        "q25": 1.0016772855856542,
+        "median": 2.197114210412249,
+        "q75": 4.545891175386076,
+        "max": 47.86933151278857,
+        "mean": 4.963371039892208
+      },
+      "c3_within_entity_pct": {
+        "n": 134,
+        "min": 0.1111111111111111,
+        "q25": 0.6666666666666666,
+        "median": 0.7777777777777778,
+        "q75": 0.9035714285714286,
+        "max": 1.0,
+        "mean": 0.7671488967778418
+      },
+      "c2_value": {
+        "n": 134,
+        "min": 0.0092542890567076,
+        "q25": 0.0808781492682365,
+        "median": 0.15063782758142047,
+        "q75": 0.20400429491341318,
+        "max": 0.3457308736514052,
+        "mean": 0.14927421495934923
+      }
+    },
+    "overlap_seasons": {
+      "n_overlap": 81,
+      "c3_value": {
+        "n": 81,
+        "min": 0.0473537974522867,
+        "q25": 1.5331715868855909,
+        "median": 3.0636014940948826,
+        "q75": 7.793730858106026,
+        "max": 47.86933151278857,
+        "mean": 6.22473015806069
+      },
+      "c3_within_entity_pct": {
+        "n": 81,
+        "min": 0.7619047619047619,
+        "q25": 0.8125,
+        "median": 0.875,
+        "q75": 1.0,
+        "max": 1.0,
+        "mean": 0.8865917756282967
+      }
+    },
+    "mean_jaccard_per_entity": 0.4897683397683397,
+    "median_jaccard_per_entity": 0.5
+  },
+  "files": [
+    "verify_extra.md",
+    "summary_extra.json",
+    "c2_flip_diagnosis_per_entity.csv",
+    "c2_flip_five_number.csv"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "generated_by": "code/figs_21.py",
+  "spec": {
+    "tif": "300 dpi, LZW, RGB, resolution tag",
+    "pdf": "vector, TrueType 42 embedded",
+    "png": "200 dpi preview"
+  },
+  "figures": {
+    "fig1_event_timeline": {
+      "caption_title": "Event timeline of severe and non-severe influenza seasons across 37 STMF entities",
+      "script": "code/figs_21.py",
+      "data_sources": {
+        "event_panel.csv": "0ad4421dde9e6dfe889b4a3b09820f0b",
+        "summary_numbers.json": "32b0d63312837e72bab3aa48e52d3595"
+      },
+      "files": {
+        "tif": {
+          "md5": "ac2bbec3d2cbd8aafcc6b8f147b81028",
+          "bytes": 349788,
+          "width_px": 2160,
+          "height_px": 1980,
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "mode": "RGB",
+          "compression": "tiff_lzw"
+        },
+        "pdf": {
+          "md5": "2ba0a4de5fa79543ff42c576869d2a31",
+          "bytes": 33072,
+          "page": "vector"
+        },
+        "png": {
+          "md5": "74eba148fc7bf98ba9d811133e92c50e",
+          "bytes": 117037,
+          "width_px": 1440,
+          "height_px": 1320,
+          "dpi": [
+            199.9996,
+            199.9996
+          ],
+          "mode": "RGBA",
+          "compression": "raw"
+        }
+      }
+    },
+    "fig2_lag_curve": {
+      "caption_title": "Severe minus non-severe all-cause mortality deviation by lag, weeks 0 to 52",
+      "script": "code/figs_21.py",
+      "data_sources": {
+        "lag_curve.csv": "5667af5f080459a16117d68b21d1afda",
+        "event_panel.csv": "0ad4421dde9e6dfe889b4a3b09820f0b"
+      },
+      "files": {
+        "tif": {
+          "md5": "b379d36da44882345f6f5b1e87b6a357",
+          "bytes": 275086,
+          "width_px": 2160,
+          "height_px": 1290,
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "mode": "RGB",
+          "compression": "tiff_lzw"
+        },
+        "pdf": {
+          "md5": "d97ded243e2a00b7fd8f2e639c96d518",
+          "bytes": 27818,
+          "page": "vector"
+        },
+        "png": {
+          "md5": "28e4c53458019a6c8bc748b889519a53",
+          "bytes": 128079,
+          "width_px": 1440,
+          "height_px": 860,
+          "dpi": [
+            199.9996,
+            199.9996
+          ],
+          "mode": "RGBA",
+          "compression": "raw"
+        }
+      }
+    },
+    "fig3_age_gradient": {
+      "caption_title": "Age-stratified severe minus non-severe mortality difference, lags 26 to 52",
+      "script": "code/figs_21.py",
+      "data_sources": {
+        "age_gradient.csv": "dbc131f680b0818a1f03381e45ba3f3c"
+      },
+      "files": {
+        "tif": {
+          "md5": "c05fe1704c02f2c278e7411a2d69ed25",
+          "bytes": 70472,
+          "width_px": 1500,
+          "height_px": 1020,
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "mode": "RGB",
+          "compression": "tiff_lzw"
+        },
+        "pdf": {
+          "md5": "90fd7f4cf98d8af85398c008e18867b0",
+          "bytes": 20509,
+          "page": "vector"
+        },
+        "png": {
+          "md5": "57b710e8d1e776cded82bc1c027c2317",
+          "bytes": 31701,
+          "width_px": 1000,
+          "height_px": 680,
+          "dpi": [
+            199.9996,
+            199.9996
+          ],
+          "mode": "RGBA",
+          "compression": "raw"
+        }
+      }
+    },
+    "fig4_robustness_forest": {
+      "caption_title": "Main estimate, sensitivity variants, and negative controls",
+      "script": "code/figs_21.py",
+      "data_sources": {
+        "summary_numbers.json": "32b0d63312837e72bab3aa48e52d3595",
+        "verify_extra/summary_extra.json": "001446b7c13750ddd8b242e153242160"
+      },
+      "files": {
+        "tif": {
+          "md5": "74f06cf54a435d9e7d66cb14d290e05e",
+          "bytes": 194348,
+          "width_px": 2160,
+          "height_px": 1380,
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "mode": "RGB",
+          "compression": "tiff_lzw"
+        },
+        "pdf": {
+          "md5": "d10d4551528d9b50937619decb8b7302",
+          "bytes": 39829,
+          "page": "vector"
+        },
+        "png": {
+          "md5": "8d56a9115919b68a9d17c6720069b8a8",
+          "bytes": 85787,
+          "width_px": 1440,
+          "height_px": 920,
+          "dpi": [
+            199.9996,
+            199.9996
+          ],
+          "mode": "RGBA",
+          "compression": "raw"
+        }
+      }
+    },
+    "figS1_sensitivity_tornado": {
+      "caption_title": "Swing of the main estimate across sensitivity settings",
+      "script": "code/figs_21.py",
+      "data_sources": {
+        "sensitivity.csv": "b9ff87df5c17249a1dfd8dccafbfb42d",
+        "summary_numbers.json": "32b0d63312837e72bab3aa48e52d3595"
+      },
+      "files": {
+        "tif": {
+          "md5": "5b074a918a189acf96d2061f234838cf",
+          "bytes": 115006,
+          "width_px": 2160,
+          "height_px": 1020,
+          "dpi": [
+            300.0,
+            300.0
+          ],
+          "mode": "RGB",
+          "compression": "tiff_lzw"
+        },
+        "pdf": {
+          "md5": "d47696b945009d3593bb6b6b5885b8aa",
+          "bytes": 23332,
+          "page": "vector"
+        },
+        "png": {
+          "md5": "def5b23115e26a2a41038ed638cb9c75",
+          "bytes": 36437,
+          "width_px": 1440,
+          "height_px": 680,
+          "dpi": [
+            199.9996,
+            199.9996
+          ],
+          "mode": "RGBA",
+          "compression": "raw"
+        }
+      }
+    }
+  }
+}

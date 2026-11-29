@@ -1,0 +1,113 @@
+{
+  "generated": "2026-11-29",
+  "inputs": {
+    "event_panel_md5": "0ad4421dde9e6dfe889b4a3b09820f0b"
+  },
+  "estimator": "Identical to the main analysis (model_A: pooled with weights = number of severe seasons, entity-level t interval, within-entity label permutation with 10,000 draws, seed 20261129)",
+  "item1_bands_full": {
+    "lag_0_13": {
+      "estimate": -0.5877734958829427,
+      "se": 0.2953868031609466,
+      "ci_lo": -1.1868456993424517,
+      "ci_hi": 0.011298707576566258,
+      "perm_p": 0.0613,
+      "n_entities": 37,
+      "n_seasons": 454,
+      "n_severe": 131
+    },
+    "lag_14_25": {
+      "estimate": -1.1100186786088528,
+      "se": 0.33714907340497957,
+      "ci_lo": -1.7937886918176094,
+      "ci_hi": -0.4262486654000963,
+      "perm_p": 0.0009,
+      "n_entities": 37,
+      "n_seasons": 454,
+      "n_severe": 131
+    },
+    "lag_26_35": {
+      "estimate": -1.6452955613992521,
+      "se": 0.7294190153156813,
+      "ci_lo": -3.1246258905620525,
+      "ci_hi": -0.16596523223645177,
+      "perm_p": 0.024,
+      "n_entities": 37,
+      "n_seasons": 467,
+      "n_severe": 134
+    },
+    "lag_36_52": {
+      "estimate": -0.04676262557304489,
+      "se": 0.48072190382387053,
+      "ci_lo": -1.0217118348581375,
+      "ci_hi": 0.9281865837120479,
+      "perm_p": 0.9365,
+      "n_entities": 37,
+      "n_seasons": 450,
+      "n_severe": 129
+    }
+  },
+  "item2_prepandemic": {
+    "definition": "Season window ends before 2020-03-01 (NH<=2018, SH<=2019); severe labels recomputed within the subsample",
+    "n_events": 438,
+    "n_entities": 37,
+    "bands": {
+      "lag_0_13": {
+        "estimate": -0.6354096289590326,
+        "ci_lo": -1.2553514017682708,
+        "ci_hi": -0.015467856149794623,
+        "perm_p": 0.0368,
+        "n_entities": 37
+      },
+      "lag_14_25": {
+        "estimate": -1.0617366551018448,
+        "ci_lo": -1.7433534440705425,
+        "ci_hi": -0.38011986613314697,
+        "perm_p": 0.002,
+        "n_entities": 37
+      },
+      "lag_26_35": {
+        "estimate": -1.8101774972137696,
+        "ci_lo": -3.2316927989533366,
+        "ci_hi": -0.38866219547420267,
+        "perm_p": 0.0109,
+        "n_entities": 37
+      },
+      "lag_36_52": {
+        "estimate": -0.22162171365645086,
+        "ci_lo": -1.2191245759777147,
+        "ci_hi": 0.7758811486648131,
+        "perm_p": 0.7033,
+        "n_entities": 37
+      }
+    },
+    "late_segment_mean_full": 1.4337301352875138,
+    "late_segment_mean_prep": 1.3016002838968745,
+    "late_segment_ci_pass_zero_full": 3,
+    "late_segment_ci_pass_zero_prep": 6
+  },
+  "item3_lag33": {
+    "definition": "Under the t=Year*53+Week index, NH anchor+33 lands on the W53 slot of year (s+1); that week exists only in ISO long years (1998/2004/2009/2015/2020), so in other years the slot is an index hole (no corresponding week, observed missing) - a mechanical artifact, not sample selection",
+    "n_events_total": 467,
+    "n_events_avail": 69,
+    "n_nh": 458,
+    "n_sh": 9,
+    "n_entities_with_avail": 36,
+    "slot_explanation_mismatches": 3,
+    "mismatch_cases": [
+      "Canada(slot 2009-W53: long year, but this entity's source data does not include W53)",
+      "Czech Republic(slot 2004-W53: long year, but this entity's source data does not include W53)",
+      "England and Wales(slot 2009-W53: long year, but this entity's source data does not include W53)"
+    ],
+    "entities_with_any_missing": 35
+  },
+  "files": [
+    "lag_bands.csv",
+    "lag_bands_prepandemic.csv",
+    "lag_curve_prepandemic.csv",
+    "lag_curve_full_ci.csv",
+    "lag_curve_compare.csv",
+    "lag33_check.csv",
+    "summary_shape.json",
+    "shape_decomp.md"
+  ]
+}
